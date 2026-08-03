@@ -1,0 +1,29 @@
+{
+  "name": "git-switch-profiles",
+  "version": "1.0.0",
+  "description": "A simple Node.js CLI tool to quickly switch between multiple Git user profiles (name and email).",
+  "main": "git-switch-profiles.js",
+  "type": "commonjs",
+  "bin": {
+    "git-switch-profiles": "git-switch-profiles.js"
+  },
+  "files": [
+    "git-switch-profiles.js",
+    "README.md"
+  ],
+  "keywords": [
+    "git",
+    "profile",
+    "config",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madebygrant/git-switch-profiles.git"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT",
+  "private": true
+}
